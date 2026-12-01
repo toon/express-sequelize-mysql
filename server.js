@@ -798,7 +798,7 @@ await sleep(300);
             { TickerId: TICKER.BBSE3, data_abertura: '2024-03-20', data_fechamento: '2025-01-27', CarteiraId: CARTEIRA.MAGAR_BRASIL }, // 13
             { TickerId: TICKER.BBSE3, data_abertura: '2025-05-19', data_fechamento: null, CarteiraId: CARTEIRA.MAGAR_BRASIL }, // 14
             // CXSE3
-            { TickerId: TICKER.CXSE3, data_abertura: '2024-03-20', data_fechamento: null, CarteiraId: CARTEIRA.MAGAR_BRASIL }, // 15
+            { TickerId: TICKER.CXSE3, data_abertura: '2024-03-20', data_fechamento: '2026-11-30', CarteiraId: CARTEIRA.MAGAR_BRASIL }, // 15
             // HYPE3
             { TickerId: TICKER.HYPE3, data_abertura: '2024-03-20', data_fechamento: null, CarteiraId: CARTEIRA.MAGAR_BRASIL }, // 16
             // IAU
@@ -904,7 +904,7 @@ await sleep(300);
             { TickerId: TICKER.ISAE4, data_abertura: '2026-05-08', data_fechamento: null, CarteiraId: CARTEIRA.MAGAR_BRASIL }, // 84 - CRIS
             { TickerId: TICKER.USDB11, data_abertura: '2026-05-08', data_fechamento: null, CarteiraId: CARTEIRA.MAGAR_BRASIL }, // 85 - CRIS
             { TickerId: TICKER.GOLD11, data_abertura: '2026-08-06', data_fechamento: null, CarteiraId: CARTEIRA.MAGAR_BRASIL }, // 86 - CRIS
-            { TickerId: TICKER.CSMG3, data_abertura: '2026-08-25', data_fechamento: null, CarteiraId: CARTEIRA.MAGAR_BRASIL }, // 87 - CRIS
+            { TickerId: TICKER.CSMG3, data_abertura: '2026-08-25', data_fechamento: '2026-11-30', CarteiraId: CARTEIRA.MAGAR_BRASIL }, // 87 - CRIS
             { TickerId: TICKER.CSMG3, data_abertura: '2026-08-25', data_fechamento: null, CarteiraId: CARTEIRA.MAGAR_BRASIL }, // 88 - IGOR
             { TickerId: TICKER.AVGO, data_abertura: '2026-10-06', data_fechamento: null, CarteiraId: CARTEIRA.MAGAR_USA }, // 89 - IGOR
             { TickerId: TICKER.VAMO3, data_abertura: '2025-05-05', data_fechamento: null, CarteiraId: CARTEIRA.DIVERSAS }, // 90 - IGOR
@@ -1072,6 +1072,9 @@ await sleep(300);
             { data: '2026-09-03', quantidade: 200, valor_unitario: 57.14, taxas: 3.43, TipoOperacaoId: TIPO_OPERACAO.COMPRA, TickerId: TICKER.CSMG3, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 88, InvestidorId: INVESTIDOR.IGOR, CorretoraId: CORRETORA.BTG },
             { data: '2026-09-03', quantidade: 100, valor_unitario: 57.17, taxas: 1.71, TipoOperacaoId: TIPO_OPERACAO.COMPRA, TickerId: TICKER.CSMG3, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 87, InvestidorId: INVESTIDOR.CRIS, CorretoraId: CORRETORA.BTG },
             { data: '2026-10-26', quantidade: 200, valor_unitario: 52.00, taxas: 3.12, TipoOperacaoId: TIPO_OPERACAO.COMPRA, TickerId: TICKER.CSMG3, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 88, InvestidorId: INVESTIDOR.IGOR, CorretoraId: CORRETORA.BTG },
+            { data: '2026-11-30', quantidade: 80, valor_unitario: 64.49, taxas: 0, TipoOperacaoId: TIPO_OPERACAO.COMPRA, TickerId: TICKER.CSMG3, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 88, InvestidorId: INVESTIDOR.IGOR, CorretoraId: CORRETORA.BTG },
+            { operacao_ir: true, data: '2026-11-30', quantidade: 220, valor_unitario: 64.49, taxas: 5.79, TipoOperacaoId: TIPO_OPERACAO.COMPRA, TickerId: TICKER.CSMG3, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 88, InvestidorId: INVESTIDOR.IGOR, CorretoraId: CORRETORA.BTG },
+            { data: '2026-11-30', quantidade: 220, valor_unitario: 64.49, taxas: 4.25, TipoOperacaoId: TIPO_OPERACAO.VENDA, TickerId: TICKER.CSMG3, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 87, InvestidorId: INVESTIDOR.CRIS, CorretoraId: CORRETORA.BTG },
             //--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
             { data: '2024-05-24', quantidade: 200, valor_unitario: 13.58, taxas: 0.80, TipoOperacaoId: TIPO_OPERACAO.COMPRA, TickerId: 11, CarteiraId: CARTEIRA.DIVERSAS, PosicaoAtivoId: 30, InvestidorId: INVESTIDOR.IGOR, CorretoraId: CORRETORA.INTER },
@@ -1087,6 +1090,9 @@ await sleep(300);
             { operacao_ir: true, data: '2026-01-02', quantidade: 600, valor_unitario: 16.70, taxas: 3.01, TipoOperacaoId: TIPO_OPERACAO.COMPRA, TickerId: TICKER.CXSE3, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 15, InvestidorId: INVESTIDOR.IGOR, CorretoraId: CORRETORA.BTG },
             { data: '2026-01-02', quantidade: 18, valor_unitario: 16.64, taxas: 0.09, TipoOperacaoId: TIPO_OPERACAO.COMPRA, TickerId: TICKER.CXSE3, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 15, InvestidorId: INVESTIDOR.IGOR, CorretoraId: CORRETORA.BTG },
             { data: '2026-05-08', quantidade: 300, valor_unitario: 17.78, taxas: 1.60, TipoOperacaoId: TIPO_OPERACAO.COMPRA, TickerId: TICKER.CXSE3, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 83, InvestidorId: INVESTIDOR.CRIS, CorretoraId: CORRETORA.BTG },
+            { data: '2026-11-30', quantidade: 782, valor_unitario: 20.46, taxas: 4.78, TipoOperacaoId: TIPO_OPERACAO.VENDA, TickerId: TICKER.CXSE3, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 15, InvestidorId: INVESTIDOR.IGOR, CorretoraId: CORRETORA.INTER },
+            { data: '2026-11-30', quantidade: 118, valor_unitario: 20.47, taxas: 0.72, TipoOperacaoId: TIPO_OPERACAO.VENDA, TickerId: TICKER.CXSE3, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 15, InvestidorId: INVESTIDOR.IGOR, CorretoraId: CORRETORA.BTG },
+            { operacao_ir: true, data: '2026-11-30', quantidade: 900, valor_unitario: 20.47, taxas: 5.52, TipoOperacaoId: TIPO_OPERACAO.COMPRA, TickerId: TICKER.CXSE3, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 83, InvestidorId: INVESTIDOR.CRIS, CorretoraId: CORRETORA.BTG },
 
             //CYRE3
             { data: '2024-03-20', quantidade: 400, valor_unitario: 24.16, taxas: 2.90, TipoOperacaoId: TIPO_OPERACAO.COMPRA, TickerId: TICKER.CYRE3, PosicaoAtivoId: 40, CarteiraId: CARTEIRA.MAGAR_BRASIL, InvestidorId: INVESTIDOR.IGOR, CorretoraId: CORRETORA.INTER },
@@ -1160,6 +1166,8 @@ await sleep(300);
             { operacao_ir: true, data: '2026-03-02', quantidade: 600, valor_unitario: 14.27, taxas: 2.57, TipoOperacaoId: TIPO_OPERACAO.COMPRA, TickerId: TICKER.SAUD3, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 21, InvestidorId: INVESTIDOR.IGOR, CorretoraId: CORRETORA.BTG },
             { operacao_ir: true, data: '2026-03-02', quantidade: 959, valor_unitario: 14.26, taxas: 2.57, TipoOperacaoId: TIPO_OPERACAO.COMPRA, TickerId: TICKER.SAUD3, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 75, InvestidorId: INVESTIDOR.CRIS, CorretoraId: CORRETORA.BTG },
             { data: '2026-03-02', quantidade: 41, valor_unitario: 14.26, taxas: 0, TipoOperacaoId: TIPO_OPERACAO.COMPRA, TickerId: TICKER.SAUD3, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 75, InvestidorId: INVESTIDOR.CRIS, CorretoraId: CORRETORA.BTG },
+            { operacao_ir: true, data: '2026-11-30', quantidade: 300, valor_unitario: 15.83, taxas: 1.42, TipoOperacaoId: TIPO_OPERACAO.COMPRA, TickerId: TICKER.SAUD3, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 21, InvestidorId: INVESTIDOR.IGOR, CorretoraId: CORRETORA.BTG },
+            { data: '2026-11-30', quantidade: 300, valor_unitario: 15.82, taxas: 1.42, TipoOperacaoId: TIPO_OPERACAO.VENDA, TickerId: TICKER.SAUD3, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 75, InvestidorId: INVESTIDOR.CRIS, CorretoraId: CORRETORA.BTG },
 
             { data: '2024-03-20', quantidade: 300, valor_unitario: 25.83, taxas: 2.32, TipoOperacaoId: TIPO_OPERACAO.COMPRA, TickerId: TICKER.SAPR11, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 22, InvestidorId: INVESTIDOR.IGOR, CorretoraId: CORRETORA.INTER },
             { data: '2024-03-21', quantidade: 72, valor_unitario: 26.19, taxas: 0.57, TipoOperacaoId: TIPO_OPERACAO.COMPRA, TickerId: TICKER.SAPR11, CarteiraId: CARTEIRA.MAGAR_BRASIL, PosicaoAtivoId: 22, InvestidorId: INVESTIDOR.IGOR, CorretoraId: CORRETORA.INTER },
