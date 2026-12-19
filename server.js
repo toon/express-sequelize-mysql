@@ -765,11 +765,18 @@ await sleep(300);
                 TipoOperacaoTaxaId: OPERACAO_TAXA.BPAC11, rolagem_de_id: 60,
             },
 
-            { nome: 'BPACL466', TickerId: TICKER.BPAC11, TipoOpcaoStatusId: TIPO_OPCAO_STATUS.EM_ANDAMENTO, data_abertura: '2026-11-19', data_vencimento: '2026-12-18', InvestidorId: INVESTIDOR.IGOR, CorretoraId: CORRETORA.BTG,
+            { nome: 'BPACL466', TickerId: TICKER.BPAC11, TipoOpcaoStatusId: TIPO_OPCAO_STATUS.ENCERRADA, data_abertura: '2026-11-19', data_vencimento: '2026-12-18', InvestidorId: INVESTIDOR.IGOR, CorretoraId: CORRETORA.BTG,
                 preco_aquisicao: 51.02, quantidade: 200, TipoOpcaoOperacaoId: TIPO_OPCAO_OPERACAO.VC, TipoOpcaoPeriodoId: TIPO_OPCAO_PERIODO.MENSAL, investido: 10204.00,
-                strike: 45.55, premio: 6.40, taxas: 1.70, data_recompra: null, preco_recompra: 0, resultado: 0,
-                preco_ativo_na_compra: 51.02, preco_ativo_no_encerramento: 0,
+                strike: 45.55, premio: 6.40, taxas: 3.79, data_recompra: '2026-12-16', preco_recompra: 9.00, resultado: -523.79,
+                preco_ativo_na_compra: 51.02, preco_ativo_no_encerramento: 54.13,
                 TipoOperacaoTaxaId: OPERACAO_TAXA.BPAC11, rolagem_de_id: 62,
+            },
+
+            { nome: 'BPACA491', TickerId: TICKER.BPAC11, TipoOpcaoStatusId: TIPO_OPCAO_STATUS.EM_ANDAMENTO, data_abertura: '2026-12-16', data_vencimento: '2027-01-15', InvestidorId: INVESTIDOR.IGOR, CorretoraId: CORRETORA.BTG,
+                preco_aquisicao: 54.09, quantidade: 200, TipoOpcaoOperacaoId: TIPO_OPCAO_OPERACAO.VC, TipoOpcaoPeriodoId: TIPO_OPCAO_PERIODO.MENSAL, investido: 10818.00,
+                strike: 48.55, premio: 6.55, taxas: 2.08, data_recompra: null, preco_recompra: 0, resultado: 0,
+                preco_ativo_na_compra: 54.09, preco_ativo_no_encerramento: 0,
+                TipoOperacaoTaxaId: OPERACAO_TAXA.BPAC11, rolagem_de_id: 63,
             },
 
 
@@ -1392,6 +1399,7 @@ await sleep(300);
             { data: '2026-09-15', valor_unitario: 0.17, total: 97.95, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.HGBS11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
             { data: '2026-10-15', valor_unitario: 0.17, total: 97.95, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.HGBS11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
             { data: '2026-11-16', valor_unitario: 0.17, total: 97.95, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.HGBS11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
+            { data: '2026-12-14', valor_unitario: 0.17, total: 97.95, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.HGBS11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
             
             //BTAL11
             { data: '2024-04-24', valor_unitario: 0.65, total: 87.10, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.BTAL11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
@@ -1460,6 +1468,7 @@ await sleep(300);
             { data: '2026-09-15', valor_unitario: 0.84, total: 89.88, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.VISC11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
             { data: '2026-10-15', valor_unitario: 0.84, total: 89.88, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.VISC11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
             { data: '2026-11-16', valor_unitario: 0.84, total: 89.88, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.VISC11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
+            { data: '2026-12-14', valor_unitario: 0.84, total: 89.88, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.VISC11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
 
             //RZTR11
             { data: '2024-04-05', valor_unitario: 0.90, total: 90.90, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.RZTR11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
@@ -1494,6 +1503,7 @@ await sleep(300);
             { data: '2026-09-08', valor_unitario: 0.85, total: 217.60, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.RZTR11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
             { data: '2026-10-07', valor_unitario: 0.85, total: 217.60, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.RZTR11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
             { data: '2026-11-09', valor_unitario: 0.85, total: 243.10, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.RZTR11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
+            { data: '2026-12-07', valor_unitario: 0.85, total: 243.10, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.RZTR11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
 
             //HSML11
             { data: '2024-04-05', valor_unitario: 0.80, total: 78.40, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.HSML11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
@@ -1528,6 +1538,7 @@ await sleep(300);
             { data: '2026-09-08', valor_unitario: 0.75, total: 132.75, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.HSML11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
             { data: '2026-10-07', valor_unitario: 0.75, total: 145.50, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.HSML11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
             { data: '2026-11-09', valor_unitario: 0.75, total: 145.50, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.HSML11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
+            { data: '2026-12-07', valor_unitario: 0.75, total: 145.50, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.HSML11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
 
             //GGRC11
             { data: '2024-04-08', valor_unitario: 0.09, total: 75.96, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.GGRC11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
@@ -1562,6 +1573,7 @@ await sleep(300);
             { data: '2026-09-09', valor_unitario: 0.10, total: 211.70, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.GGRC11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
             { data: '2026-10-08', valor_unitario: 0.10, total: 241.70, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.GGRC11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
             { data: '2026-11-10', valor_unitario: 0.10, total: 241.70, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.GGRC11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
+            { data: '2026-12-08', valor_unitario: 0.10, total: 241.70, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.GGRC11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
 
             //BTLG11
             { data: '2024-04-25', valor_unitario: 0.76, total: 69.92, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.BTLG11, CarteiraId: CARTEIRA.MAGAR_BRASIL },
@@ -1862,6 +1874,8 @@ await sleep(300);
             { data: '2025-12-10', valor_unitario: 0.04, total: 36.98, TipoProventoId: TIPO_PROVENTO.JCP, TickerId: TICKER.SAUD3, CarteiraId: CARTEIRA.MAGAR_BRASIL },
             { data: '2025-12-10', valor_unitario: 0.03, total: 31.94, TipoProventoId: TIPO_PROVENTO.JCP, TickerId: TICKER.SAUD3, CarteiraId: CARTEIRA.MAGAR_BRASIL },
             { data: '2025-12-10', valor_unitario: 0.04, total: 38.91, TipoProventoId: TIPO_PROVENTO.JCP, TickerId: TICKER.SAUD3, CarteiraId: CARTEIRA.MAGAR_BRASIL },
+            { data: '2026-12-17', valor_unitario: 0.19, total: 184.72, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.SAUD3, CarteiraId: CARTEIRA.MAGAR_BRASIL },
+            { data: '2026-12-17', valor_unitario: 0.04, total: 41.50, TipoProventoId: TIPO_PROVENTO.JCP, TickerId: TICKER.SAUD3, CarteiraId: CARTEIRA.MAGAR_BRASIL },
 
 
             { data: '2025-03-13', valor_unitario: 0.58, total: 0.58, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.MSFT, CarteiraId: CARTEIRA.MAGAR_USA },
@@ -1870,6 +1884,7 @@ await sleep(300);
             { data: '2025-12-11', valor_unitario: 0.64, total: 0.64, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.MSFT, CarteiraId: CARTEIRA.MAGAR_USA },
             { data: '2026-03-12', valor_unitario: 0.64, total: 1.27, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.MSFT, CarteiraId: CARTEIRA.MAGAR_USA },
             { data: '2026-09-10', valor_unitario: 0.64, total: 1.27, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.MSFT, CarteiraId: CARTEIRA.MAGAR_USA },
+            { data: '2026-12-10', valor_unitario: 0.69, total: 1.37, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.MSFT, CarteiraId: CARTEIRA.MAGAR_USA },
 
             //CONY
             { data: '2025-08-25', valor_unitario: 2.41, total: 8.67, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.CONY, CarteiraId: CARTEIRA.DIVERSAS },
@@ -1935,6 +1950,9 @@ await sleep(300);
             { data: '2026-11-16', valor_unitario: 0.08, total: 0.38, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.CONY, CarteiraId: CARTEIRA.DIVERSAS },
             { data: '2026-11-20', valor_unitario: 0.10, total: 0.50, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.CONY, CarteiraId: CARTEIRA.DIVERSAS },
             { data: '2026-11-30', valor_unitario: 0.09, total: 0.44, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.CONY, CarteiraId: CARTEIRA.DIVERSAS },
+            { data: '2026-12-04', valor_unitario: 0.10, total: 0.48, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.CONY, CarteiraId: CARTEIRA.DIVERSAS },
+            { data: '2026-12-11', valor_unitario: 0.08, total: 0.40, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.CONY, CarteiraId: CARTEIRA.DIVERSAS },
+            { data: '2026-12-18', valor_unitario: 0.08, total: 0.37, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.CONY, CarteiraId: CARTEIRA.DIVERSAS },
 
             //ISAE4
             { data: '2025-01-21', valor_unitario: 0.72, total: 257.53, TipoProventoId: TIPO_PROVENTO.JCP, TickerId: TICKER.ISAE4, CarteiraId: CARTEIRA.MAGAR_BRASIL },
@@ -1952,6 +1970,17 @@ await sleep(300);
 
             { data: '2025-12-17', valor_unitario: 0.14, total: 245.19, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.KEPL3, CarteiraId: CARTEIRA.MAGAR_BRASIL },
             { data: '2025-12-26', valor_unitario: 0.14, total: 245.19, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.KEPL3, CarteiraId: CARTEIRA.MAGAR_BRASIL },
+
+            //HYPE3
+            { data: '2025-12-17', valor_unitario: 0.17, total: 49.81, TipoProventoId: TIPO_PROVENTO.JCP, TickerId: TICKER.HYPE3, CarteiraId: CARTEIRA.MAGAR_BRASIL },
+            { data: '2025-12-17', valor_unitario: 0.12, total: 48.68, TipoProventoId: TIPO_PROVENTO.DIVIDENDOS, TickerId: TICKER.HYPE3, CarteiraId: CARTEIRA.MAGAR_BRASIL },
+            { data: '2025-12-17', valor_unitario: 0.08, total: 16.53, TipoProventoId: TIPO_PROVENTO.JCP, TickerId: TICKER.HYPE3, CarteiraId: CARTEIRA.MAGAR_BRASIL },
+            { data: '2025-12-17', valor_unitario: 0.08, total: 16.53, TipoProventoId: TIPO_PROVENTO.JCP, TickerId: TICKER.HYPE3, CarteiraId: CARTEIRA.MAGAR_BRASIL },
+            { data: '2025-12-17', valor_unitario: 0.08, total: 24.82, TipoProventoId: TIPO_PROVENTO.JCP, TickerId: TICKER.HYPE3, CarteiraId: CARTEIRA.MAGAR_BRASIL },
+            { data: '2025-12-17', valor_unitario: 0.14, total: 57.50, TipoProventoId: TIPO_PROVENTO.JCP, TickerId: TICKER.HYPE3, CarteiraId: CARTEIRA.MAGAR_BRASIL },
+            { data: '2025-12-17', valor_unitario: 0.08, total: 24.91, TipoProventoId: TIPO_PROVENTO.JCP, TickerId: TICKER.HYPE3, CarteiraId: CARTEIRA.MAGAR_BRASIL },
+            { data: '2025-12-17', valor_unitario: 0.08, total: 24.91, TipoProventoId: TIPO_PROVENTO.JCP, TickerId: TICKER.HYPE3, CarteiraId: CARTEIRA.MAGAR_BRASIL },
+            { data: '2026-12-15', valor_unitario: 0.99, total: 397.80, TipoProventoId: TIPO_PROVENTO.JCP, TickerId: TICKER.HYPE3, CarteiraId: CARTEIRA.MAGAR_BRASIL },
 
         ]);
 
